@@ -1,0 +1,10 @@
+# Build outputs
+build/
+*.o
+*.app
+
+# Temporary files & caches
+.DS_Store
+*.swp
+*~
+AppIcon.iconset/
