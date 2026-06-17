@@ -7,6 +7,7 @@
 <p align="center">
   <img src="docs/popover.png" alt="AndroidTransfer Menu Bar Popover" width="300" style="border-radius: 8px; margin-right: 20px; vertical-align: middle;" />
   <img src="docs/menubar.png" alt="AndroidTransfer Status Bar" width="380" style="border-radius: 8px; vertical-align: middle;" />
+  <img src="docs/main_window.png" alt="AndroidTransfer Menu Bar Popover" width="300" style="border-radius: 8px; margin-right: 20px; vertical-align: middle;" />
 </p>
 
 ---
